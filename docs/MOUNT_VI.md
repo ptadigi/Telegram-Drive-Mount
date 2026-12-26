@@ -1,5 +1,7 @@
 # Hướng dẫn mount Ổ Đĩa Cloud Ảo
 
+[English](MOUNT.en.md) · [Tiếng Việt](MOUNT_VI.md)
+
 Có 2 chế độ mount hỗ trợ chính thức:
 
 1. Native mount (production) - dùng WinFsp/FUSE qua cgofuse.
